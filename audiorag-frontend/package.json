@@ -1,0 +1,9 @@
+{
+  "name": "audiorag-frontend-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix audiorag-frontend run dev",
+    "build": "npm --prefix audiorag-frontend run build",
+    "start": "npm --prefix audiorag-frontend run start"
+  }
+}
